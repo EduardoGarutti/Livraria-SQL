@@ -17,7 +17,7 @@ create table Livro(
 	qntDisponivel int,
 
 	constraint pk_livro primary key (isbn),
-	constraint chk_qntLivro check (qntDisponivel > 0)
+	constraint chk_qntLivro check (qntDisponivel >= 0)
 );
 
 create table autor_livro(
